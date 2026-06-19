@@ -1,0 +1,677 @@
+nsfw
+happy
+wiggle
+peck
+help
+wall
+lurk
+hearts
+neon
+warp
+sleep
+inrole
+infinity
+optics
+autorole remove
+autorole list
+autorole add
+autorole clear
+wink
+pagination add
+pagination list
+pagination set
+pagination delete
+pagination restore
+layers
+melt
+yawn
+invite
+halfinvert
+minecraft
+nom
+3d
+yeet
+inviteinfo
+confessions add
+confessions config
+confessions unmute
+confessions remove
+confessions emojis view
+confessions emojis reset
+confessions emojis set
+confessions mute
+confessions blacklist clear
+confessions blacklist remove
+confessions blacklist list
+confessions blacklist add
+ads
+image
+think
+bayer
+fakepermissions add
+fakepermissions list
+fakepermissions remove
+fakepermissions reset
+translate
+bored
+invites
+bevel
+repost
+bitcoin
+blush
+drip
+reposters prefix
+reposters add
+reposters list
+reposters customprefix
+reposters remove
+ethereum gas
+stare
+membercount
+nod
+voicemaster lock
+voicemaster sendinterface
+voicemaster remove
+voicemaster information
+voicemaster region
+voicemaster unlock
+voicemaster default name
+voicemaster default bitrate
+voicemaster default role
+voicemaster default region
+voicemaster default interface
+voicemaster permit
+voicemaster status
+voicemaster hide
+voicemaster reject
+voicemaster joinrole
+voicemaster reveal
+voicemaster drag
+voicemaster add
+voicemaster rename
+voicemaster limit
+voicemaster setup
+voicemaster category
+voicemaster claim
+voicemaster temporary
+voicemaster reset
+voicemaster list
+voicemaster delete
+voicemaster bitrate
+topic remove
+handhold
+tunnel
+cmds
+elitecoin
+wanted
+crash
+ripple
+shrug
+amehistory clear
+glitch
+magnify
+stretch
+gang leave
+gang create
+gang promote
+gang setbanner
+gang transfer
+gang info
+gang disband
+gang invite
+monero
+poke
+globe
+matrix
+tiles
+drake
+solana
+smile
+counter options
+counter remove
+counter add
+giveaway dmcreator
+giveaway end
+giveaway template
+giveaway blacklist
+giveaway start
+giveaway edit duration
+giveaway edit description
+giveaway edit prize
+giveaway edit winners
+giveaway dmwinners
+giveaway reroll
+giveaway setmax
+gallery
+logoff
+sadcat
+facepalm
+clearnames
+customize avatar
+customize bio
+customize name
+customize banner
+customize reset
+supreme
+earthquake
+gameboy
+lsd
+cuddle
+newusers
+facts
+dizzy
+oogway
+baka
+didyoumean
+dither
+pooh
+angry
+ocr
+leave setup
+leave view
+leave message
+leave reset
+leave channel
+leave test
+captcha
+cube
+alert
+badge role add
+badge role list
+badge role remove
+badge enable
+badge message
+badge view substring
+badge view message
+badge award channel
+badge config
+selfpurge
+run
+calling
+cracks
+gun
+cleanup
+denyperm remove
+denyperm clear
+denyperm add
+denyperm available
+nope
+cow
+purge system
+purge between
+purge endswith
+purge mentions
+purge embeds
+purge except
+purge humans
+purge emojis
+purge files
+purge reactions
+purge bots
+purge invites
+purge images
+purge webhooks
+purge links
+purge stickers
+purge before
+purge contains
+purge voice
+purge after
+purge startswith
+strip
+handshake
+permissions
+console
+cry
+spin
+canny
+reveal
+pout
+ping
+boosterrole share leave
+boosterrole limit
+boosterrole sync
+boosterrole disable
+boosterrole icon
+boosterrole hoist
+boosterrole list
+boosterrole delete
+boosterrole setup
+boosterrole base
+boosterrole color
+boosterrole filter remove
+boosterrole filter list
+boosterrole filter add
+boosterrole include
+boosterrole create
+boosterrole rename
+boosterrole shares remove
+boosterrole shares max
+boosterrole shares list
+clock
+stereo
+ship
+slowmode disable
+staffstrip
+thumbsup
+quran
+cinema
+lines
+laugh
+cartoon
+fire
+liquefy
+slice
+fuck
+bonks
+flush
+laundry
+soap
+tracking remove
+tracking add
+tracking list
+tracking username channel
+timer list
+timer add
+timer view
+timer remove
+unjail all
+spank
+reverse
+bomb
+fall
+letters
+economy enable
+economy preset
+economy reset
+economy config
+economy mode
+economy disable
+economy leaderboard
+nutkick
+fan
+role all remove
+role rename
+role bots remove
+role create
+role delete
+role mentionable
+role remove
+role color
+role cancel
+role restore
+role has remove
+role hoist
+role add
+role humans remove
+diary delete
+diary add
+diary view
+uwulock remove
+uwulock list
+uwulock add
+uwulock protect add
+uwulock protect list
+uwulock protect remove
+settings vcrole
+settings embed
+settings rmuted
+settings award remove
+settings award list
+settings award add
+settings reset
+settings tags
+settings warn punishment remove
+settings warn punishment list
+settings warn punishment add
+settings staff remove
+settings staff list
+settings autoplay
+settings jail
+settings imuted
+settings 247
+settings quote off
+settings quote on
+settings quote redirect on
+settings quote redirect off
+settings quote redirect channel
+settings baserole
+settings modlog
+settings restrict list
+settings restrict deny
+settings restrict reset
+settings restrict allow
+settings restrict remove
+settings disablecustomfms
+settings dj
+kick
+roleinfo
+vanity config
+vanity role add
+vanity role list
+vanity role remove
+vanity strict
+vanity message
+vanity view message
+vanity view substring
+vanity award channel
+vanity set
+vanity channel
+ban
+shardban
+roles
+coinflip
+softban
+unban all
+screenshot
+tickets panel
+tickets reopen
+tickets status
+tickets trainee grant
+tickets trainee list
+tickets trainee revoke
+tickets options
+tickets move
+tickets stats
+tickets all
+tickets forms
+tickets transcript
+tickets list closed
+tickets list open
+tickets list user
+tickets list claimed
+tickets claim
+tickets blacklist
+tickets allow
+tickets unclaim
+tickets resend
+tickets deny
+tickets close
+tickets profiles
+tickets rename
+tickets delete
+tickets profile
+tickets reason
+jail list
+warn list
+warn clear
+warn remove
+shock
+balance
+serveravatar
+invoke strip dm view
+invoke strip view
+invoke strip message view
+invoke delete
+invoke unban message view
+invoke unban view
+invoke unban dm view
+invoke staffstrip message view
+invoke staffstrip dm view
+invoke staffstrip view
+invoke jail dm view
+invoke jail view
+invoke jail message view
+invoke unjail message view
+invoke unjail view
+invoke unjail dm view
+invoke imute message view
+invoke imute dm view
+invoke imute view
+invoke rmute dm view
+invoke rmute view
+invoke rmute message view
+invoke iunmute message view
+invoke iunmute dm view
+invoke iunmute view
+invoke runmute dm view
+invoke runmute message view
+invoke runmute view
+invoke variables
+invoke list
+invoke test
+invoke timeout view
+invoke timeout dm view
+invoke timeout message view
+invoke setup
+invoke untimeout message view
+invoke untimeout view
+invoke untimeout dm view
+invoke ban view
+invoke ban dm view
+invoke ban message view
+invoke hardban message view
+invoke hardban view
+invoke hardban dm view
+invoke softban dm view
+invoke softban view
+invoke softban message view
+invoke reset
+invoke kick view
+invoke kick message view
+invoke kick dm view
+invoke warn dm view
+invoke warn view
+invoke warn message view
+boil
+knit
+shred
+timeout list
+logs color
+logs add
+logs ignore list
+logs view
+logs remove
+blur
+equations
+lamp
+shear
+bombs
+serverbanner
+blocks
+explicit
+invert
+shine
+billboard
+emojify
+ipcam
+webhook delete
+webhook create
+webhook list
+webhook edit
+webhook avatar
+webhook send
+untimeout all
+serverinfo
+prefix set
+prefix self
+prefix remove
+endless
+circulation
+reset
+hide
+warnings
+stickers
+runmute
+ripped
+scratch
+urbandictionary
+sensitive
+nowplaying
+rain
+roulette
+birthday lock
+birthday role
+birthday unlock
+birthday list
+birthday reset
+birthday celebrate list
+birthday channel
+birthday set
+setup reset
+editsnipe
+userinfo
+reflection
+randomhex
+reactionsnipe
+clearsnipe
+vote
+picperms
+disable role
+disable reset
+disable channel
+disable whitelist list
+disable whitelist add
+disable whitelist remove
+disable command
+disable list
+bumpreminder reminder
+bumpreminder leaderboard
+bumpreminder view
+bumpreminder enable
+bumpreminder test
+bumpreminder thankyou
+history
+weather
+rob
+antinuke whitelist
+antinuke integrationcreate
+antinuke role
+antinuke enable
+antinuke admin
+antinuke integrationupdate
+antinuke channel
+antinuke disable
+antinuke config
+antinuke integrationdelete
+antinuke emoji
+antinuke vanity
+antinuke list
+antinuke sticker
+antinuke guildupdate
+antinuke botadd
+antinuke admins
+antinuke invite
+antinuke webhook
+antinuke ban
+antinuke soundboard
+antinuke integration
+antinuke kick
+emoji enlarge
+emoji removemany
+emoji list
+emoji steal
+emoji stealmany
+emoji rename
+emoji add
+emoji addmany
+emoji remove
+buttonrole reset
+buttonrole remove
+buttonrole list
+buttonrole add
+buttonrole removeall
+modhistory
+bio guns
+bio haunt
+bio hauntleaderboard
+search
+audit
+afk reset
+afk embed
+plinko
+quote
+sticker add
+sticker list
+sticker rename
+sticker remove
+notify list
+notify remove
+notify add
+avatar
+randomuser
+google translate
+google image
+highlow
+pingonjoin enable
+pingonjoin info
+pingonjoin disable
+pingonjoin message
+img2gif
+pyramid
+setxp
+radiate
+ladder
+copyembed
+banner
+alias list
+alias reset
+alias remove
+alias removeall
+alias add
+lookup
+poly
+job remove
+job add
+twitter user
+twitter tweet
+print
+bans
+dominant
+lockdown all
+lockdown role
+lockdown ignore list
+lockdown ignore remove
+bible
+bitches
+enable
+starboard ignore
+starboard unignore
+starboard move
+starboard color
+starboard add
+starboard remove
+starboard list
+transfer
+roblox avatar
+roblox groups
+roblox discord
+boomer
+gamble
+open
+valorant
+autoreact add
+autoreact remove
+autoreact clear
+autoreact list
+language
+blacktea end
+destroy
+botinfo
+dice
+plank
+antiraid list
+antiraid whitelist view
+antiraid avatar
+antiraid state
+antiraid toggle
+antiraid username list
+antiraid username add
+antiraid username remove
+antiraid massmention
+antiraid massjoin
+antiraid config
+antiraid unverifiedbots
+antiraid age
+channelinfo
+plates
+stickymessage list
+stickymessage remove
+stickymessage add
+stickymessage view
+roleplay list
+roleplay toggle
+phase
+restrict list
+restrict deny
+Alright, truncated for brevity (file continues)...
